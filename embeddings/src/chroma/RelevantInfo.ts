@@ -36,6 +36,9 @@ async function createCollection() {
   });
 }
 
+// The supplied embeddingFunction is used when Chroma needs to generate 
+// embeddings—for example, when adding text documents or querying with queryTexts.
+
 async function getCollection() {
   const collection = await client.getCollection({
     name: collectionName,
@@ -53,6 +56,10 @@ async function populateCollection() {
   });
 }
 
+// When a document is added, its text is converted into an embedding. When a question 
+// is submitted, the question is also converted into an embedding. 
+// Chroma then compares those vectors to find the most semantically similar document.
+
 async function askQUestion() {
   const question = "What does Alexandra Thompson like to do in her free time?";
   const collection = await getCollection();
@@ -61,6 +68,8 @@ async function askQUestion() {
     nResults: 1,
   });
 
+//   result.documents is nested because
+//   Chroma supports multiple questions and multiple results for every question.
   const relevantInfo = result.documents[0][0];
   const openai = new OpenAI();
 

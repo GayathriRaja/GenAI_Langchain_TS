@@ -96,6 +96,11 @@ npm init -y
 npm i openai
 npm start
 npm i -D typescript ts-node @types/node
+<!-- if ts-node is not getting recognized
+Press Ctrl+Shift+P.
+Type TypeScript: Restart TS Server.
+Press Enter.
+ -->
 npm install -D typescript@5.9.3 ts-node @types/node
 npm  install tiktoken
 
@@ -121,9 +126,23 @@ http://localhost:8000/api/v2/heartbeat
 npm i chromadb
 npm i @chroma-core/default-embed
 npm install @chroma-core/openai
+npm install @pinecone-database/pinecone
 
 http://localhost:8000/api/v2/tenants/default_tenant/databases/default_database/collections
 http://localhost:8000/docs/
 
 
+<!-- Langchain -->
+npm i langchain
+npm install @langchain/openai
+npm install @langchain/
+npm install @langchain/classic @langchain/core
+npm install @langchain/community cheerio --legacy-peer-deps
+npm install @langchain/textsplitters --legacy-peer-deps
+npm install pdf-parse@1.1.1 --save-exact --legacy-peer-deps
+npm install chromadb --legacy-peer-deps
 
+
+<!-- Hugging Face -->
+npm i @huggingface/inference
+npm install @huggingface/transformers

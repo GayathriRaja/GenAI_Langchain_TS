@@ -1,3 +1,7 @@
+  <!--
+  Retrieval Augmented Generation(RAG) -> It allows AI model to answer using the information based on documents or database instead of replying only on training data.
+  -->
+  
   <!-- 
     Embeddings Concept-> It will convert text or sentance into list of number
     The complete list forms mathematical pattern represenating a sentence meaning.
@@ -33,7 +37,17 @@
 
 <!-- 
 
-      Vector Databse concept
+      Vector Databse concept:
+
+---------------------------------------------------------------------------------------------------
+      A vector database searches by meaning or similarity.
+      The words are different, but the meanings are related. A vector database can recognize this relationship. 
+      Text → Embedding model → Vector → Vector database
+
+      An embedding model converts text into a list of numbers called a vector. Pinecone or Chroma stores those vectors and quickly finds the most similar ones.
+---------------------------------------------------------------------------------------------------
+
+
 
       A database designed to story embeddings(numerical represenation of data) and
       retrieve item of similar meanings or pattern using similarity search.
